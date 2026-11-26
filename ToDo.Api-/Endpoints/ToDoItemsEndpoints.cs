@@ -22,7 +22,6 @@ namespace ToDo.Api_.Endpoints
 
 
         }
-
         private static async Task<IResult> GetAllToDoItems
          (AppDbContext dbContext , IMapper mapper)
         {
